@@ -4,23 +4,23 @@ Um jogo de plataforma onde você precisa resgatar seu irmão enquanto evita ou d
 <h3>COMEÇANDO</h3>
 
 Pré-requisitos:  
-Pygame Zero (pip install pgzero);
+Pygame Zero (pip install pgzero)<br>
 Math  
-Rect do Pygame (Apenas essa clase, como consta no comando do teste)  
+Rect do Pygame (Apenas esta clase, como consta no comando do teste)  
 
 Instalação: 
 Clone o repositório com 
 git clone https://github.com/eduerdoy/SaveYoutBrother-KodLand-.git
 
-Na pasta do projeto, execute o seguinte comando para abrir o jogo: 
+Na pasta do projeto, execute o seguinte comando para abrir o jogo:<br> 
 pgzrun kodland.py
 
 <h3>COMO JOGAR</h3>  
-Controles  
-W - Pular  
-A - Mover para Esquerda  
-D - Mover para Direita  
-Mouse - Navegação no Menu  
+Controles<br>  
+W - Pular<br>  
+A - Mover para Esquerda<br>  
+D - Mover para Direita<br>  
+Mouse - Navegação no Menu<br><br>  
 
 Características do Jogo:  
 	-Navegue pelas plataformas  
